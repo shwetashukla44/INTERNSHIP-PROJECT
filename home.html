@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    <style>
+      /* Reset */
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, sans-serif;
+      }
+      body {
+        line-height: 1.6;
+        background: #e9ffe9;
+        color: #333;
+      }
+      /* Hero Section */
+      .hero {
+        height: 70vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: white;
+        text-align: center;
+        margin: 20px;
+        background-image: url(homeimage.jpg);
+        background-repeat: no-repeat;
+        background-size: cover;
+      }
+      .hero h2 {
+        font-size: 40px;
+        background: rgba(0,0,0,0.5);
+        padding: 10px 20px;
+        border-radius: 10px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      .maintop {
+        height: 300px;
+        background-color: #f7fff7;
+        text-align: center;
+        padding-top: 100px;
+      }
+      .main {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 20px;
+        color: #f7fff7;
+      }
+      .main div {
+        border-radius: 10px;
+        box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        transition: transform 0.3s;
+        background-size: cover;
+        background-repeat: no-repeat;
+        text-align: center;
+        padding-top: 200px;
+        height: 500px;
+      }
+      .main div:hover {
+        transform: scale(1.05);
+      }
+      .div1 { background-image: url(insecticides.jpg); }
+      .div2 { background-image: url(Organicimage.webp); }
+      .div3 { background-image: url(customerimage.jpg); }
+      /* Navbar */
+      nav {
+        background: #228b22;
+        color: #fff;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 15px 20px;
+      }
+      nav h1 {
+        font-size: 22px;
+      }
+      .nav-links {
+        display: flex;
+        gap: 20px;
+      }
+      .nav-links a {
+        color: #fff;
+        text-decoration: none;
+        font-weight: bold;
+      }
+      .hamburger {
+        display: none;
+        flex-direction: column;
+        cursor: pointer;
+      }
+      .hamburger div {
+        width: 25px;
+        height: 3px;
+        background: white;
+        margin: 4px;
+      }
+      /* Footer */
+      .footer {
+        background: #228b22;
+        color: #fff;
+        text-align: center;
+        padding: 15px;
+        margin: 0 auto;
+        max-width: 700px;
+        margin-top: 20px;
+      }
+    </style>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" crossorigin="anonymous" />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav>
+      <h1><i class="fa-solid fa-leaf"></i> Kisan Sewa Kendra</h1>
+  <div class="nav-links">
+        <a href="index.html">Main</a>
+        <a style="border:1px solid #f7fff7;" href="home.html">Home</a>
+        <a href="products.html">Products</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </div>
+  <div class="hamburger">
+        <div></div>
+        <div></div>
+        <div></div>
+      </div>
+    </nav>
+    <!-- Hero -->
+    <section class="hero">
+      <h2>Grow Healthy with Kisan Sewa Kendra Fertilizers</h2>
+    </section>
+    <div class="maintop">
+      <h1 style="color: #228b22;">What Our Clients Say</h1>
+      <p>Kisan Sewa Kendra has been my go-to supplier for quality fertilizers. Their service is dependable!</p>
+    </div>
+    <div class="main">
+      <div class="div1">
+        <h1>Insecticides</h1>
+        <p>Kisan Sewa Kendra offers effective insecticides that safeguard crops from pests, ensuring healthier harvests and better yields.</p>
+      </div>
+      <div class="div2">
+        <h1>Organic Options</h1>
+        <p>We provide a range of organic fertilizers that promote sustainable farming practices for environmentally-conscious farmers.</p>
+      </div>
+      <div class="div3">
+        <h1>Custom Blends</h1>
+        <p>Our custom blends cater to specific crop needs, ensuring you achieve the best possible growing conditions.</p>
+      </div>
+    </div>
+    <!-- Footer -->
+    <div class="footer">
+      <p>&copy; 2025 Kisan Sewa Kendra Fertilizers❤️. All rights reserved.</p>
+    </div>
+    </script>
+  </body>
+</html>

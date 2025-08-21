@@ -1,0 +1,193 @@
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About</title>
+    <style>
+  /* Reset and only used styles */
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, sans-serif;
+      }
+      body {
+        line-height: 1.6;
+        background: #e9ffe9;
+        color: #333;
+      }
+      /* About */
+      .about {
+        padding: 40px 20px;
+        text-align: center;
+        padding-top: 20px;
+      }
+      .about h1,
+      .about h3 {
+        margin-top: 15px;
+        margin-bottom: 3px;
+        color: #228b22;
+      }
+      .about p {
+        max-width: 700px;
+        margin: auto;
+      }
+      .aboutus {
+        height: 500px;
+        width: 100%;
+        display: flex;
+      }
+      .aboutustext {
+        padding-top: 150px;
+        margin: 20px;
+        height: 500px;
+      }
+      .aboutusimg {
+        background-image: url(aboutus.jpg);
+        background-size: cover;
+        background-repeat: no-repeat;
+        width: 50%;
+        height: 500px;
+      }
+      .ourmissionimg {
+        background-image: url(ourmission.jpg);
+        background-size: cover;
+        background-repeat: no-repeat;
+        width: 50%;
+        height: 500px;
+      }
+      .ourteamimg {
+        background-image: url(ourteam2.jpg);
+        background-size: cover;
+        background-repeat: no-repeat;
+        width: 50%;
+        height: 500px;
+      }
+      .comimpimg {
+        background-image: url(comimp.jpg);
+        background-size: cover;
+        background-repeat: no-repeat;
+        width: 50%;
+        height: 500px;
+      }
+      .aboutusimg,
+      .ourmissionimg,
+      .ourteamimg,
+      .comimpimg {
+        border-radius: 10px;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        transition: transform 0.3s;
+      }
+      .comimpimg:hover,
+      .aboutusimg:hover,
+      .ourmissionimg:hover,
+      .ourteamimg:hover {
+        transform: scale(1.05);
+      }
+      /* Navbar */
+      nav {
+        background: #228b22;
+        color: #fff;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 15px 20px;
+      }
+      nav h1 {
+        font-size: 22px;
+      }
+      .nav-links {
+        display: flex;
+        gap: 20px;
+      }
+      .nav-links a {
+        color: #fff;
+        text-decoration: none;
+        font-weight: bold;
+      }
+      .hamburger {
+        display: none;
+        flex-direction: column;
+        cursor: pointer;
+      }
+      .hamburger div {
+        width: 25px;
+        height: 3px;
+        background: white;
+        margin: 4px;
+      }
+  /* Removed unused .main, .mainimage, .maintext classes */
+      .footer {
+        background: #228b22;
+        color: #fff;
+        text-align: center;
+        padding: 15px;
+        margin: 0 auto;
+        max-width: 700px;
+      }
+    </style>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" crossorigin="anonymous" />
+  </head>
+  <body>
+    <nav>
+      <h1><i class="fa-solid fa-leaf"></i> Kisan Sewa Kendra</h1>
+  <div class="nav-links">
+        <a href="index.html">Main</a>
+        <a href="home.html">Home</a>
+        <a href="products.html">Products</a>
+        <a style="border: 1px solid #f7fff7;" href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </div>
+  <div class="hamburger">
+        <div></div>
+        <div></div>
+        <div></div>
+      </div>
+    </nav>
+    <!-- About -->
+    <section class="about" id="about">
+      <div class="aboutus">
+        <div class="aboutusimg"></div>
+        <div class="aboutustext">
+          <h1>About Kisan Sewa Kendra</h1>
+          <p>
+            Kisan Sewa Kendra is dedicated to empowering farmers with high-quality agricultural products and expert guidance. Founded with a vision to support sustainable farming, we strive to provide reliable solutions that help our customers achieve better yields and improve their livelihoods. We are dedicated to providing sustainable and effective fertilizer solutions for farmers and gardeners. Our mission is to help you grow healthier crops while protecting the environment.
+          </p>
+        </div>
+      </div>
+      <div class="aboutus">
+        <div class="aboutustext">
+          <h1>Our Mission</h1>
+          <p>
+            Our mission is to bridge the gap between modern agricultural technology and traditional farming practices. We believe in promoting eco-friendly methods and offering products that are both effective and safe for the environment.
+          </p>
+        </div>
+        <div class="ourmissionimg"></div>
+      </div>
+      <div class="aboutus">
+        <div class="ourteamimg"></div>
+        <div class="aboutustext">
+          <h1>Our Team</h1>
+          <p>
+            Our team consists of experienced agronomists, passionate advisors, and dedicated staff who are always ready to assist you. We value integrity, innovation, and customer satisfaction above all.
+          </p>
+        </div>
+      </div>
+      <div class="aboutus">
+        <div class="aboutustext">
+          <h1>Community Impact</h1>
+          <p>
+            We actively engage with local communities, organizing workshops and training sessions to educate farmers about the latest trends and best practices in agriculture.
+          </p>
+        </div>
+        <div class="comimpimg"></div>
+      </div>
+    </section>
+    <!-- Footer -->
+    <div class="footer">
+      <p>&copy; 2025 Kisan Sewa Kendra Fertilizers❤️. All rights reserved.</p>
+    </div>
+  </body>
+</html>
